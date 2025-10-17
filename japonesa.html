@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocina Japonesa - Sabores del Mundo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍽️</span>
+                        <span class="logo-text">Sabores del Mundo</span>
+                    </a>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#categorias">Menú</a></li>
+                        <li><a href="index.html#sobre-nosotros">Nosotros</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <a href="carrito.html" class="cart-btn">
+                            🛒 Carrito
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>/</span>
+                <span>Cocina Japonesa</span>
+            </div>
+            <h1 class="page-title">🍱 Cocina Japonesa</h1>
+            <p class="page-description">Descubre la elegancia y frescura de la gastronomía japonesa</p>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="category-nav">
+        <div class="container">
+            <div class="category-links">
+                <a href="japonesa.html" class="category-link active">🍱 Japonesa</a>
+                <a href="india.html" class="category-link">🍛 India</a>
+                <a href="mediterranea.html" class="category-link">🥙 Mediterránea</a>
+                <a href="mexicana.html" class="category-link">🌮 Mexicana</a>
+                <a href="postres.html" class="category-link">🍰 Postres</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-grid" id="menuGrid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+                <div class="loading">Cargando menú...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sabores del Mundo</h3>
+                    <p>Comida preparada y saludable a domicilio con sabores internacionales.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#categorias">Menú</a></li>
+                        <li><a href="carrito.html">Carrito</a></li>
+                        <li><a href="index.html#sobre-nosotros">Nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="japonesa.html">Japonesa</a></li>
+                        <li><a href="india.html">India</a></li>
+                        <li><a href="mediterranea.html">Mediterránea</a></li>
+                        <li><a href="mexicana.html">Mexicana</a></li>
+                        <li><a href="postres.html">Postres</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 info@saboresdelmund.com</p>
+                    <p>📱 +52 55 1234 5678</p>
+                    <p>⏰ Lun-Dom: 11:00 - 22:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sabores del Mundo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        // Cargar menú de la categoría
+        loadCategoryMenu('japonesa');
+    </script>
+</body>
+</html>

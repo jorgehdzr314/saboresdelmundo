@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Sabores del Mundo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍽️</span>
+                        <span class="logo-text">Sabores del Mundo</span>
+                    </a>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#categorias">Menú</a></li>
+                        <li><a href="index.html#sobre-nosotros">Nosotros</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>/</span>
+                <a href="carrito.html">Carrito</a>
+                <span>/</span>
+                <span>Checkout</span>
+            </div>
+            <h1 class="page-title">Finalizar Pedido</h1>
+        </div>
+    </section>
+
+    <section class="checkout-section">
+        <div class="container">
+            <div class="checkout-layout">
+                <!-- Checkout Form -->
+                <div class="checkout-form">
+                    <form id="checkoutForm">
+                        <!-- Información del Cliente -->
+                        <div class="form-section">
+                            <h3>📋 Información de Contacto</h3>
+                            <div class="form-group">
+                                <label for="name">Nombre Completo *</label>
+                                <input type="text" id="name" name="name" required placeholder="Juan Pérez">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico *</label>
+                                <input type="email" id="email" name="email" required placeholder="juan@ejemplo.com">
+                                <small>Recibirás tu recibo en este correo</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono Celular *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+52 55 1234 5678">
+                                <small>Para confirmación por SMS (opcional)</small>
+                            </div>
+                        </div>
+
+                        <!-- Dirección de Entrega -->
+                        <div class="form-section">
+                            <h3>📍 Dirección de Entrega</h3>
+                            <div class="form-group">
+                                <label for="address">Dirección Completa *</label>
+                                <textarea id="address" name="address" required rows="3" placeholder="Calle, número, colonia, código postal, ciudad"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="instructions">Instrucciones de Entrega</label>
+                                <textarea id="instructions" name="instructions" rows="2" placeholder="Referencias, indicaciones especiales, etc. (opcional)"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Método de Pago -->
+                        <div class="form-section">
+                            <h3>💳 Método de Pago</h3>
+                            <div class="payment-methods">
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="cash" checked>
+                                    <span class="payment-icon">💵</span>
+                                    <span>Efectivo al Recibir</span>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="card">
+                                    <span class="payment-icon">💳</span>
+                                    <span>Tarjeta (Próximamente)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-large" id="submitOrder">
+                            Confirmar Pedido
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3>Resumen del Pedido</h3>
+                    <div id="orderItems" class="order-items">
+                        <!-- Los items se cargarán dinámicamente -->
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="summarySubtotal">$0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Envío:</span>
+                        <span id="summaryDelivery">$50</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-row summary-total">
+                        <span>Total a Pagar:</span>
+                        <span id="summaryTotal">$0</span>
+                    </div>
+                    <div class="delivery-info">
+                        <p><strong>⏱️ Tiempo de entrega estimado:</strong></p>
+                        <p>45-60 minutos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Confirmación -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon success">✓</div>
+            <h2>¡Pedido Confirmado!</h2>
+            <p>Tu pedido ha sido recibido exitosamente.</p>
+            <div class="order-details">
+                <p><strong>Número de Pedido:</strong> <span id="orderNumber"></span></p>
+                <p><strong>Total:</strong> <span id="orderTotal"></span></p>
+                <p><strong>Tiempo estimado:</strong> 45-60 minutos</p>
+            </div>
+            <p class="modal-message">Hemos enviado un recibo a tu correo electrónico con todos los detalles.</p>
+            <a href="index.html" class="btn btn-primary">Volver al Inicio</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sabores del Mundo</h3>
+                    <p>Comida preparada y saludable a domicilio con sabores internacionales.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#categorias">Menú</a></li>
+                        <li><a href="carrito.html">Carrito</a></li>
+                        <li><a href="index.html#sobre-nosotros">Nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="japonesa.html">Japonesa</a></li>
+                        <li><a href="india.html">India</a></li>
+                        <li><a href="mediterranea.html">Mediterránea</a></li>
+                        <li><a href="mexicana.html">Mexicana</a></li>
+                        <li><a href="postres.html">Postres</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 info@saboresdelmund.com</p>
+                    <p>📱 +52 55 1234 5678</p>
+                    <p>⏰ Lun-Dom: 11:00 - 22:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sabores del Mundo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

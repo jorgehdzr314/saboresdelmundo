@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - Sabores del Mundo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍽️</span>
+                        <span class="logo-text">Sabores del Mundo</span>
+                    </a>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#categorias">Menú</a></li>
+                        <li><a href="index.html#sobre-nosotros">Nosotros</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <a href="carrito.html" class="cart-btn active">
+                            🛒 Carrito
+                            <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>/</span>
+                <span>Carrito</span>
+            </div>
+            <h1 class="page-title">🛒 Tu Carrito</h1>
+        </div>
+    </section>
+
+    <section class="cart-section">
+        <div class="container">
+            <div class="cart-layout">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div id="cartItemsContainer">
+                        <!-- Los items se cargarán dinámicamente -->
+                    </div>
+                    <div id="emptyCart" class="empty-cart" style="display: none;">
+                        <div class="empty-cart-icon">🛒</div>
+                        <h3>Tu carrito está vacío</h3>
+                        <p>Agrega algunos platillos deliciosos para comenzar</p>
+                        <a href="index.html#categorias" class="btn btn-primary">Ver Menú</a>
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <h3>Resumen del Pedido</h3>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Envío:</span>
+                        <span id="deliveryFee">$50</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-row summary-total">
+                        <span>Total:</span>
+                        <span id="total">$0</span>
+                    </div>
+                    <button id="checkoutBtn" class="btn btn-primary btn-block" disabled>
+                        Proceder al Pago
+                    </button>
+                    <a href="index.html#categorias" class="btn btn-secondary btn-block">
+                        Seguir Comprando
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sabores del Mundo</h3>
+                    <p>Comida preparada y saludable a domicilio con sabores internacionales.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#categorias">Menú</a></li>
+                        <li><a href="carrito.html">Carrito</a></li>
+                        <li><a href="index.html#sobre-nosotros">Nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="japonesa.html">Japonesa</a></li>
+                        <li><a href="india.html">India</a></li>
+                        <li><a href="mediterranea.html">Mediterránea</a></li>
+                        <li><a href="mexicana.html">Mexicana</a></li>
+                        <li><a href="postres.html">Postres</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 info@saboresdelmund.com</p>
+                    <p>📱 +52 55 1234 5678</p>
+                    <p>⏰ Lun-Dom: 11:00 - 22:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sabores del Mundo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
